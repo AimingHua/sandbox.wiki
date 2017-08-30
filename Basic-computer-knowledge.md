@@ -12,3 +12,5 @@ Linux kernel is block of code and data layout in hardware memory to waiting for 
 http://www.thegeekstuff.com/2011/02/linux-boot-process
 ### Anatomy of a Program in Memory
 http://duartes.org/gustavo/blog/post/anatomy-of-a-program-in-memory/
+### How the Kernel Manages Your Memory
+http://duartes.org/gustavo/blog/post/how-the-kernel-manages-your-memory/

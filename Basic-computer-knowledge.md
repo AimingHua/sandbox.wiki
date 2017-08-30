@@ -16,3 +16,5 @@ http://duartes.org/gustavo/blog/post/kernel-boot-process/
 http://duartes.org/gustavo/blog/post/anatomy-of-a-program-in-memory/
 ### How the Kernel Manages Your Memory
 http://duartes.org/gustavo/blog/post/how-the-kernel-manages-your-memory/
+### The C/C++ Compilation Process
+http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html

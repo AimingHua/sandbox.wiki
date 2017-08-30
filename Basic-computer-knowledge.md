@@ -8,3 +8,5 @@ Linux kernel is block of code and data layout in hardware memory to waiting for 
 **idle**(pid=0) In Linux, one idle task is created for every processor; whenever there's no other process to run on that CPU, the idle task is scheduled. idle task is used for process accounting and also reduce energy consumption.  
 **init**(pid=1) It is responsible for initializing the system, it is started directly by the kernel and resists signal 9. all other userspace processes are either started directly by init or by one of its child process.  
 **kthreadd**(pid=2) It's a special kernel thread and is parent of all other kernel threads. kernel threads are not children of init, they are typically used to manage hardware that's why they are directly handled by the kernel and have high priority.
+### Linux bootup process   
+http://www.thegeekstuff.com/2011/02/linux-boot-process

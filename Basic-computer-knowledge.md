@@ -10,6 +10,8 @@ Linux kernel is block of code and data layout in hardware memory to waiting for 
 **kthreadd**(pid=2) It's a special kernel thread and is parent of all other kernel threads. kernel threads are not children of init, they are typically used to manage hardware that's why they are directly handled by the kernel and have high priority.
 ### Linux Bootup Process   
 http://www.thegeekstuff.com/2011/02/linux-boot-process
+### Linux Kernel Boot process
+http://duartes.org/gustavo/blog/post/kernel-boot-process/
 ### Anatomy of a Program in Memory
 http://duartes.org/gustavo/blog/post/anatomy-of-a-program-in-memory/
 ### How the Kernel Manages Your Memory
